@@ -22,7 +22,7 @@ I co-founded Appear, where we built API tooling. Appear has wound down, but two 
 - Homelabs and edge devices
 - Running AI models locally
 - Games
-- LEGO with my son, and anything Lord of the Rings
+- Anything Lord of the Rings
 
 ### Say hi
 
