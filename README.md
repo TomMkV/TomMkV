@@ -15,7 +15,9 @@ It's MIT licensed and works with Claude Code, Codex and Cursor. Self-host it on 
 I co-founded Appear, where we built API tooling. Appear has wound down, but two of its open-source projects are still up and usable:
 
 - [OAS Zod Validator](https://github.com/appear-sh/OAS-Zod-Validator): an OpenAPI 3.x validator built on Zod, as a library and a CLI
-- [API Validator](https://github.com/appear-sh/api-validator): validates an OpenAPI spec and scores it against a checklist of what tool-calling agents read
+- [API Validator](https://github.com/appear-sh/api-validator): validates an OpenAPI spec and scores it against a checklist of what tool-calling agents read.
+
+Oh, and hoo.sh - a fun little email sig tool.
 
 ### Off the clock
 
