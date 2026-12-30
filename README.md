@@ -17,7 +17,7 @@ I co-founded Appear, where we built API tooling. Appear has wound down, but two 
 - [OAS Zod Validator](https://github.com/appear-sh/OAS-Zod-Validator): an OpenAPI 3.x validator built on Zod, as a library and a CLI
 - [API Validator](https://github.com/appear-sh/api-validator): validates an OpenAPI spec and scores it against a checklist of what tool-calling agents read.
 
-Oh, and hoo.sh - a fun little email sig tool.
+Oh, and [hoo.sh](https://www.hoo.sh/) - a fun little email sig tool.
 
 ### Off the clock
 
