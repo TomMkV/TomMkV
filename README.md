@@ -26,4 +26,4 @@ I co-founded Appear, where we built API tooling. Appear has wound down, but two 
 
 ### Say hi
 
-[X](https://x.com/Tom_MkV) · [LinkedIn](https://www.linkedin.com/in/thomasedwardpeterson/) · [Medium](https://medium.com/@Tom_MkV) · [tommkv.me](https://tommkv.me)
+[X](https://x.com/Tom_MkV) · [tommkv.me](https://tommkv.me)
